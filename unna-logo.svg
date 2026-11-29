@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -10 520 230" role="img" aria-labelledby="title">
   <title id="title">UNNA — Seu estilo, suas escolhas</title>
-  <path d="M154 65 C165 5 355 5 366 65" fill="none" stroke="#56352b" stroke-width="9" stroke-linecap="round"/>
-  <rect x="146" y="58" width="18" height="13" rx="2" fill="#b38a45"/><rect x="356" y="58" width="18" height="13" rx="2" fill="#b38a45"/>
-  <text x="260" y="118" text-anchor="middle" fill="#56352b" font-family="Georgia,serif" font-size="90" letter-spacing="5">UNNA</text>
-  <path d="M245 103 Q280 135 320 103" fill="none" stroke="#bd765e" stroke-width="5"/>
-  <text x="260" y="157" text-anchor="middle" fill="#56352b" font-family="Arial,sans-serif" font-size="14" letter-spacing="3.5">SEU ESTILO, SUAS ESCOLHAS.</text>
-  <path d="M150 190h92m36 0h92m-110 0q0-20 18-25 18 5 18 25m-18 0v-13" fill="none" stroke="#b38a45" stroke-width="2"/>
+  <path d="M154 65 C165 5 355 5 366 65" fill="none" stroke="#493126" stroke-width="9" stroke-linecap="round"/>
+  <rect x="146" y="58" width="18" height="13" rx="2" fill="#B58A62"/><rect x="356" y="58" width="18" height="13" rx="2" fill="#B58A62"/>
+  <text x="260" y="118" text-anchor="middle" fill="#493126" font-family="Georgia,serif" font-size="90" letter-spacing="5">UNNA</text>
+  <path d="M245 103 Q280 135 320 103" fill="none" stroke="#B65332" stroke-width="5"/>
+  <text x="260" y="157" text-anchor="middle" fill="#493126" font-family="Arial,sans-serif" font-size="14" letter-spacing="3.5">SEU ESTILO, SUAS ESCOLHAS.</text>
+  <path d="M150 190h92m36 0h92m-110 0q0-20 18-25 18 5 18 25m-18 0v-13" fill="none" stroke="#B58A62" stroke-width="2"/>
 </svg>
